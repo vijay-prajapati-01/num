@@ -6,4 +6,3 @@ b=int(input("Enter second no "))
 res=a+b
 print(res)
 
-ggdshg
